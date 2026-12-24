@@ -1,6 +1,5 @@
-import type { Metadata } from "next";
 
-export const metadata: Metadata = {
+export const metadata = {
   title: "Privacy Policy | Besura Conveyors",
   description: "How Besura Chats handles your information on WhatsApp.",
 };
